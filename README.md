@@ -7,8 +7,8 @@ Analysis of 10,000+ retail orders to identify how discounting impacts profitabil
 Python, Pandas, NumPy, Google Colab
 
 ## Key Findings
-- High discount orders average -109% profit margin vs +34% for no-discount orders
-- Central region is the only loss-making region (avg -10.4%) due to highest discounts (24%)
+- High discount orders average -108.9% profit margin vs +34.01% for no-discount orders.
+- Central region is the only loss-making region (avg -10.4%) due to highest discounts rates.
 - 5 sub-categories are consistently loss-making: Tables, Bookcases, Appliances, Binders, Machines
 - 856 orders have abnormally high discounts — all are loss-making
 
